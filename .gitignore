@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# private source documents (original certificate PDFs must remain private and not be committed to the public repository)
+/source-documents/
+
+# Google AI Studio temporary files
+/.aistudio/
